@@ -162,4 +162,6 @@ ISC, as stated in [package.json](package.json).
 
 ## Author
 
-Created by [Prasoon](https://github.com/prasoons97).
+Created by:
+[Prasoon](https://github.com/prasoons97).
+[Kim](https://github.com/kimelliotkarlsson).
