@@ -12,6 +12,11 @@ dist/
 dist-ssr/
 build/
 
+# Test output
+coverage/
+playwright-report/
+test-results/
+
 # Logs
 logs/
 *.log
