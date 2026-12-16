@@ -1,0 +1,33 @@
+
+{
+  "name": "reading-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A reading tracker web app for students and everyday readers who want an organized place to log and follow their reading.",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "packages"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "restart:backend": "npm run restart --workspace=backend",
+    "build": "npm run build --workspaces --if-present",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prasoons97/reading-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+ "bugs": {
+    "url": "https://github.com/prasoons97/reading-tracker/issues"
+  },
+  "homepage": "https://github.com/prasoons97/reading-tracker#readme"
+}
